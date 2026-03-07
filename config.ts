@@ -52,6 +52,13 @@ export const apps: AppConfig[] = [
 
   // ── Tools ─────────────────────────────────────────────
   {
+    name: "catan",
+    url: "https://catan.henrypye.xyz",
+    description: "Catan leaderboard",
+    category: "tools",
+    status: "live",
+  },
+  {
     name: "finance",
     url: "https://finance.henrypye.xyz",
     description: "Finances",
