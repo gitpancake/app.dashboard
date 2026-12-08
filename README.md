@@ -1,6 +1,8 @@
-# dashboard.henrypye.xyz
+# App Dashboard
 
-Personal app dashboard — routes to Henry's projects as tiles in a Jarvis-esque black/white UI.
+> This app is no longer hosted. Clone it and run it yourself.
+
+A launcher page: tiles that link to your own apps, in a Jarvis-esque black/white UI.
 
 ## Tech Stack
 
@@ -25,7 +27,7 @@ Edit `config.ts` — add an entry to the `apps` array:
 ```ts
 {
   name: "my-app",
-  url: "https://my-app.henrypye.xyz",
+  url: "https://my-app.example.com",
   description: "Short description",
   category: "tools",        // website | personal | flashcastr | tools
   status: "live",           // live | dev | offline
